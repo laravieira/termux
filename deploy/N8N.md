@@ -10,7 +10,8 @@ pip install setuptools
 
 ### Download N8N globally
 ```shell
-NODE_OPTIONS="--max-old-space-size=1024" JOBS=1 npm install n8n -g --package-lock=false
+npm install -g @napi-rs/canvas-android-arm64
+NODE_OPTIONS="--max-old-space-size=1024" JOBS=1 npm install n8n -g --package-lock=false --force
 ```
 
 ### Create postgres database and user
@@ -57,10 +58,12 @@ NODE_OPTIONS=--max_old_space_size=3048 \
 N8N_PAYLOAD_SIZE_MAX=8192 \
 N8N_FORMDATA_FILE_SIZE_MAX=8192 \
 NODES_EXCLUDE=[] \
-WEBHOOK_URL=https://[host] \
+N8N_WEBHOOK_URL=https://[host] \
 N8N_EDITOR_BASE_URL=https://[host] \
 N8N_HOST=https://[host] \
 N8N_ENFORCE_SETTINGS_FILE_PERMISSIONS=true \
+N8N_UNVERIFIED_PACKAGES_ENABLED=true \
+N8N_EXPRESSION_ENGINE=legacy \
 GENERIC_TIMEZONE=America/Sao_Paulo \
 TZ=America/Sao_Paulo \
 n8n start

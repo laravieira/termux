@@ -36,7 +36,7 @@ sv reload httpd && sv up httpd
 - The port 80 is not available on Android, so `Listen` is 8080;
 - Enable `rewrite_module`;
 - Set the default admin email;
-- On Termux ´localhost´ can't resolve, so `ServerName` is `127.0.0.1:8080`;
+- On Termux `localhost` can't resolve, so `ServerName` is `127.0.0.1:8080`;
 - Disable all access to any folder by default;
 - Set the root folder to `~/www`, for when calling `127.0.0.1:8080`;
 - Set the default access to the `~/` folder and subfolders;
