@@ -6,7 +6,9 @@ go-whatsapp-web-multidevice, a multi-user WhatsApp Web that expose a REST API.
 pkg install golang ffmpeg libwebp -y
 ```
 
-### Build
+### Build from source
+Follow the [GO configuration guide](/GO.md).
+
 ```bash
 cd ~/projects
 git clone https://github.com/aldinokemal/go-whatsapp-web-multidevice gowa

@@ -2,16 +2,7 @@
 ### Build from source
 To build Alloy for Termux you will need a powerful linux system, your phone will not handle the build. I choose Debian on WSL, since my machine has 32G of RAM.
 
-Make sure you have on the linux machine the same Go version as your Termux, in my case is 1.26.3:
-```shell
-sudo apt remove golang golang-go -y
-
-wget https://go.dev/dl/go1.26.3.linux-amd64.tar.gz
-sudo tar -C /usr/local -xzf go1.26.3.linux-amd64.tar.gz
-echo 'export PATH=$PATH:/usr/local/go/bin' >> ~/.bashrc
-source ~/.bashrc
-go version
-```
+Follow the [GO configuration guide](/GO.md).
 
 Clone the Alloy repository and go to the `collector` folder
 ```shell
